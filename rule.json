@@ -1,0 +1,587 @@
+{
+  "Name": "DomainAndIPSetRoutingRule",
+  "Priority": 0,
+  "Statement": {
+    "OrStatement": {
+      "Statements": [
+        {
+          "AndStatement": {
+            "Statements": [
+              {
+                "OrStatement": {
+                  "Statements": [
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "chatbotserveruat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "chatbotportaluat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "idfcapiuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "loscolenderapiuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "brescorecardapiuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "newbikebazaaruat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "bikebazaarappsuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "gbluat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "gblbackenduat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "gblpaymentsuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "ittestserver.bikebazaar.net",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "nachuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "nachserveruat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "bbmuthootdisburalapiuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "muthootcustomercollectionapiuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "middlewareuateks.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "painsuranceapiuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "yubiapiuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "authuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "bbmandateintegrationsuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "bbmandateintegrationscronuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "sfdcdataapiuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "ekycencryptionuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "ekycapiuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "ssfbapiuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "IPSetReferenceStatement": {
+                  "ARN": "arn:aws:wafv2:ap-south-1:444320815966:regional/ipset/alb-office-nw-uat/68207fcf-8fd7-442c-8c3d-ebe3c2e6d02d",
+                  "IPSetForwardedIPConfig": {
+                    "HeaderName": "X-Forwarded-For",
+                    "FallbackBehavior": "MATCH",
+                    "Position": "FIRST"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "AndStatement": {
+            "Statements": [
+              {
+                "OrStatement": {
+                  "Statements": [
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "businessrulesapiuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    },
+                    {
+                      "ByteMatchStatement": {
+                        "SearchString": "bbsfdcnewmiddlewareapiuat.bikebazaar.com",
+                        "FieldToMatch": {
+                          "SingleHeader": {
+                            "Name": "host"
+                          }
+                        },
+                        "TextTransformations": [
+                          {
+                            "Priority": 0,
+                            "Type": "LOWERCASE"
+                          }
+                        ],
+                        "PositionalConstraint": "EXACTLY"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "IPSetReferenceStatement": {
+                  "ARN": "arn:aws:wafv2:ap-south-1:444320815966:regional/ipset/default-business-rules-api-uat/2286cd67-4632-42e5-9b06-97fd5e4e6ee7",
+                  "IPSetForwardedIPConfig": {
+                    "HeaderName": "X-Forwarded-For",
+                    "FallbackBehavior": "MATCH",
+                    "Position": "FIRST"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "AndStatement": {
+            "Statements": [
+              {
+                "ByteMatchStatement": {
+                  "SearchString": "digitaljourneyuat.bikebazaar.com",
+                  "FieldToMatch": {
+                    "SingleHeader": {
+                      "Name": "host"
+                    }
+                  },
+                  "TextTransformations": [
+                    {
+                      "Priority": 0,
+                      "Type": "LOWERCASE"
+                    }
+                  ],
+                  "PositionalConstraint": "EXACTLY"
+                }
+              },
+              {
+                "IPSetReferenceStatement": {
+                  "ARN": "arn:aws:wafv2:ap-south-1:444320815966:regional/ipset/default-digital-journey-backend-uat/1b3f7dec-0323-4612-981b-31034b09cbb4",
+                  "IPSetForwardedIPConfig": {
+                    "HeaderName": "X-Forwarded-For",
+                    "FallbackBehavior": "MATCH",
+                    "Position": "FIRST"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "AndStatement": {
+            "Statements": [
+              {
+                "ByteMatchStatement": {
+                  "SearchString": "finonelmsapiuat.bikebazaar.com",
+                  "FieldToMatch": {
+                    "SingleHeader": {
+                      "Name": "host"
+                    }
+                  },
+                  "TextTransformations": [
+                    {
+                      "Priority": 0,
+                      "Type": "LOWERCASE"
+                    }
+                  ],
+                  "PositionalConstraint": "EXACTLY"
+                }
+              },
+              {
+                "IPSetReferenceStatement": {
+                  "ARN": "arn:aws:wafv2:ap-south-1:444320815966:regional/ipset/default-finone-lms-api-uat/ba5e491e-8d59-4cf9-b067-73881b2e3a4f",
+                  "IPSetForwardedIPConfig": {
+                    "HeaderName": "X-Forwarded-For",
+                    "FallbackBehavior": "MATCH",
+                    "Position": "FIRST"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "Action": {
+    "Allow": {}
+  },
+  "VisibilityConfig": {
+    "SampledRequestsEnabled": true,
+    "CloudWatchMetricsEnabled": true,
+    "MetricName": "DomainAndIPSetRoutingRule"
+  }
+}
